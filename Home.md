@@ -18,6 +18,9 @@ Contents:
 * Q: New autoinstaller says that it can't find a config file
 * A: Are you still running the previous 7.0 version of the doorcontrol system? If you are, use the old autoinstaller to wipe files and reinstall with new autoinstaller (recommended) or update the doorcontrol, run it once, and use the autoinstaller again. If you are using the new 1.#.# or 2.#.# system, please file an issue report with exactly what is happening and I'll help.
 ***
+* Q: Multidoor doesn't work after using accelerated door setup without an analyzer component
+* A: Try updating the accelerated door setup. The old one had a line of code which entered in the uuid input wrong.
+***
 * Q: There is something not working quite right and I don't know what is wrong!
 * A: File an issue report and explain what's happening, and I'll come and help.
 ***
