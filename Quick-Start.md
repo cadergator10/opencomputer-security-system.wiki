@@ -26,5 +26,6 @@ HOW TO DELETE PASSES
 1. press remove var
 2. choose from the dropdown the var you want to delete
 3. press remove var. Now it will say to restart the database. After you do this, all changes will be applied and added to every user.
+Please note: All door versions before 2.1.1 will be broken if a pass is deleted. Door versions 2.1.2 and after will be fine, but if a pass was set for a door, the door will not open, but should not crash.
 
 There is no ability to edit passes. If you want to add a group or you make a mistake, you must delete the var and add it again.
