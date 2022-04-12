@@ -1,4 +1,4 @@
-#What is the security api?
+# What is the security api?
 
 The security API is a link to the security system so you can make your own programs that run with credentials from the server (If someone has pass, then the code runs etc.) It adds a lot more variability to your creations if you want to add something unique. Want a program that lets you control your robots that only lets you use it if you have a pass? This is the way.
 
@@ -17,7 +17,7 @@ check basic example program to show how to set it up
 that's it. I know it probably doesn't makes sense, so check the basic example program to understand what I'm saying.
 
 
-#Basic example program
+# Basic example program
 ```
 local api = require("securityAPI")
 local event = require("event")
