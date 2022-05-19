@@ -1,5 +1,5 @@
 # What is it?
-Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics and the accelerated door setup programs on it. The new update will include the runtime door editing for versions 2.2.2
+Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics, accelerated door setup, and runtime door editing programs on it.
 
 ## Diagnostics
 This is how you can see what all the doors are set up to, check passes, and see if the door is working correctly.
