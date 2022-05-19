@@ -36,6 +36,9 @@ Contents:
 * OpenOS database isn't working well
 * **As I do not work mainly on the openos database, there could be bugs in it I do not know about. OpenOS database also does not support new 2.#.# version, so make sure that's correct too.**
 ***
+* Why does "Entire Door settings" not show up on the diagnostic mode of the diag tablet?
+* **Your doorcontrol version may be too old for it. Versions 2.2.1 and up are what I believe to be supported. Before that only gives the main door and passes.**
+***
 * Why isn't there any more troubleshooting here?
 * **Nothing else has come up, and I'll add to here as it pops up. Issue reports help me add more here.**
 ***
