@@ -80,7 +80,7 @@ There are two ways you can set it up: the easy (using the pass set up with the s
 
 # Example program using this (Coming soon 2.3.0)
 
-In this example, the hidden string's var key is "accessnum". All code is subject to change. This is the advanced method.
+In this example, the hidden string's var key is "accessnum". All code is subject to change. This is the advanced method. If you change "accessnum" to true without the quotation marks, it will use whatever pass you setup in the api.setup area.
 
 ```
 local api = require("securityAPI")
@@ -96,9 +96,10 @@ api.setup()
 
 while true do
   --Check for card swipes
+  print("waiting for ze swoipe")
   ev, address, user, str, uuid, data = event.pull("magData") --str is the crypted user information.
   --[[Check the credentials of the user. received checks if it was successful in sending the message.
-  If received = true, check will be true or false depending if user has access; If received = false, check is error message
+  If received = true, check will be true or false depending if user has access; If received = false, check is error message]]
   local received, check = api.getVar(str,varString)
   if received then
     local num = 0
