@@ -48,14 +48,31 @@ end
 
 # Setting up a custom hidden string program (Coming soon 2.3.0)
 
-Setup is kind of similar to that previously. However, logic is handled on your end instead of simply sending the card data straight to the server and having it tell you true or false. All instructions are subject to change
+Setup is kind of similar to that previously. However, logic is handled on your end instead of simply sending the card data straight to the server and having it tell you true or false. All instructions are subject to change.
+
+There are two ways you can set it up: the easy (using the pass set up with the setup function) or the more advanced, hard coded way (give it the var string) These 2 can "technically be used interchangeably", however if you use the easy way, you won't be able to use normal pass checking.
+
+## Easy way:
+
+1. Download the program using the wget program on the raw data. Save as securityAPI.lua
+2. In your program, include the library using require("securityAPI.lua")
+3. Also include the event library with require("event")
+4. Have it run the setup method in the security API (For the pass setup, ensure you use the simple pass setup and that the pass you setup is a string. The string you would like to read does not matter and is not used, so set it to whatever you want)
+5. Make sure a magSwipe event is checked and the 4th variable pulled from it is saved.
+6. Run the getVar method, passing the 4th variable from step 5 and then true. Pull 2 variables from the method.
+7. Have it check the 1st variable if it's true. If true, the second variable should include the data that was in that variable for the user.
+8. Perform whatever logic you want, whether it's lowering or increasing a number, linking it to another program by uuid, etc.
+9. Run the setVar method, passing the 4th variable from step 5 and then true as the second variable, and lastly the new string value. Pull 2 variables (1 is fine) from the method.
+10. Have it check the 1st variable if it's true. If true, it received it. If false, there was an error, which is listed in the second variable.
+
+## Advanced way:
 
 1. Download the program using the wget program on the raw data. Save as securityAPI.lua
 2. In your program, include the library using require("securityAPI.lua")
 3. Also include the event library with require("event")
 4. Have it run the setup method in the security API (Cryptkey setup is important, but the pass setup doesn't matter unless you plan on also checking a user's pass.)
 5. Make sure a magSwipe event is checked and the 4th variable pulled from it is saved.
-6. *This is where it is important to pay attention.* Run the getVar method, passing the 4th variable from step 5 and then the name of the key for the variable you want to grab (var name. Must be a hidden string or regular string). Pull 2 variables from the method.
+6. Run the getVar method, passing the 4th variable from step 5 and then the name of the key for the variable you want to grab (var name. Must be a hidden string or regular string). Pull 2 variables from the method.
 7. Have it check the 1st variable if it's true. If true, the second variable should include the data that was in that variable for the user.
 8. Perform whatever logic you want, whether it's lowering or increasing a number, linking it to another program by uuid, etc.
 9. Run the setVar method, passing the 4th variable from step 5 and then the name of the key for the variable you want to edit (var name. Must be a hidden or regular string), and lastly the new string value. Pull 2 variables (1 is fine) from the method.
@@ -63,7 +80,7 @@ Setup is kind of similar to that previously. However, logic is handled on your e
 
 # Example program using this (Coming soon 2.3.0)
 
-In this example, the hidden string's var key is "accessnum". All code is subject to change.
+In this example, the hidden string's var key is "accessnum". All code is subject to change. This is the advanced method.
 
 ```
 local api = require("securityAPI")
