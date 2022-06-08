@@ -21,6 +21,7 @@ that's it. I know it probably doesn't makes sense, so check the basic example pr
 ```
 local api = require("securityAPI")
 local event = require("event")
+local computer = require("computer")
 
 --[[This sets up the program with the server. If this
 is the first time setting up the server, it asks you to
@@ -32,16 +33,16 @@ while true do
   --Check for card swipes
   ev, address, user, str, uuid, data = event.pull("magData") --str is the crypted user information.
   --[[Check the credentials of the user. received checks if it was successful in sending the message.
-  If received = true, check will be true or false depending if user has access; If received = false, check is error message
+  If received = true, check will be true or false depending if user has access; If received = false, check is error message]]
   local received, check = api.checkPass(str)
   if received then
-    print("User has access: " .. check)
-    os.beep()
+    print("User has access: " .. tostring(check))
+    computer.beep()
     if check then
-      os.beep()
+      computer.beep()
     end
   else
-    print("Error: " .. check)
+    print("Error: " .. tostring(check))
   end
 end
 ```
