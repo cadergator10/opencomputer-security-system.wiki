@@ -1,8 +1,8 @@
 # Quickly get your security system up and running
 
-1. You should first install the server onto your computer. This should have a lot of ram if you can (2 3.5 best, 4 3.5 recommended) and at minimum tier 2 screen but 3 is best. Choose the 1.#.# system if you don't care about pass setup or the 2.#.# system if you want to add your passes and variables and such. SERVER MUST BE DONE BEFORE DOORCONTROL SYSTEMS CAN BE SET UP
-2. Set up the database. If you have the 1.#.# system, you can install the openos or mineos versions, but if it's 2.#.#, there is only a mineos system. If doing openOS, wget the raw files for both the gui.lua and database lua into the same folder on the computer. gui.lua must be named as such, but the database can be named anything. If doing the MineOS database (recommended), install MineOS on the computer, and then open the appstore and search up "security database" and choose the correct one based upon your server choice (1.0 or 2.0).
-3. IF USING SERVER VERSION 2.#.#, SCROLL DOWN TO BOTTOM FOR HOW TO SET UP PASSES! THIS SHOULD BE DONE BEFORE SETTING UP ALL DOOR CONTROLS!!!
+1. You should first install the server onto your computer. This should have a lot of ram if you can (2 3.5 best, 4 3.5 recommended) and at minimum tier 2 screen but 3 is best. Choose the 2.#.# system as the 1.#.# system is heavily outdated and likely broken. SERVER MUST BE DONE BEFORE DOORCONTROL SYSTEMS CAN BE SET UP
+2. Set up the database. Install MineOS on the computer, and then open the appstore and search up "security database" and choose the correct one (2.0 version).
+3. Set up the passes (down below)
 4. Open up the database at least once and if you want, make a few users.
 5. Go to the computer you want to set up the doorcontrol and enter "pastebin run cP70MhB0"
 6. Press no for the accelerated door setup (you probably won't be using this yet if you are quick starting your system, its good for huge multidoor systems)
@@ -28,4 +28,8 @@ HOW TO DELETE PASSES
 3. press remove var. Now it will say to restart the database. After you do this, all changes will be applied and added to every user.
 Please note: All door versions before 2.1.1 will be broken if a pass is deleted. Door versions 2.1.2 and after will be fine, but if a pass was set for a door, the door will not open, but should not crash.
 
-There is no ability to edit passes. If you want to add a group or you make a mistake, you must delete the var and add it again.
+HOW TO EDIT PASSES
+1. press edit var
+2. choose from the dropdown the var you want to edit (only int and -int, or level and group vars, can be edited)
+3. change the settings you want. Level/int passes allow you to change the check above value, and group/-int passes let you change the groups.
+4. Press change var. It should restart the database. After you do this, all changes will be applied.
