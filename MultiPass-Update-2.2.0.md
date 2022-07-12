@@ -1,6 +1,6 @@
 # Basic Information
 
-The new multipass system is a more advanced version of pass checking. While before, it involved having one door being set to one pass, now you can set one door to have a variety of functions! Note: This is for the new 2.2.0 version of everything (not out as of when I am making this wiki), so if you have a version prior to this or a 1.#.# door, this is not applicable.
+The new multipass system is a more advanced version of pass checking. While before, it involved having one door being set to one pass, now you can set one door to have a variety of functions! Note: This is for the new 2.2.0 version of everything, so if you have a version prior to this or a 1.#.# door, this is not applicable.
 When you do update a door to the 2.2.0 version, it will automatically change the config to fit the new version (meaning no resetting up doors!)
 
 # Pass Types
@@ -21,4 +21,4 @@ It can seem tedious to set up, but when you get to the part to set up the passes
 <li>Enter amount of reject passes you want, then supreme passes after that.</li>
 </ol>
 
-That should be it! If you want only 1 pass for a door, then set 0 for all the passes except a supreme, then set that pass up. I might make an option for the very beginning of the pass setup for simplified setup (the same as it was previously), so if you are only setting 1 pass per door, you don't have to keep going through every single pass type.
+That should be it! There is an option in the installer to use simple setup. This works exactly like how it used to before the multipass. If you don't want to add multiple passes to every door and only want one, use the simple setup.
