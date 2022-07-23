@@ -13,6 +13,19 @@ There are many functions that are logged in the server.
 * Checking user...: This is when someone swipes their card. It is checking if they are allowed to go through. What comes after this is whether they are allowed in. It will either say access granted or access denied.
 
 # Installation
+
+2.4.0 Autoinstaller version
+1. Turn on the computer and cd to the folder you want to install to
+2. Run "pastebin run cP70MhB0"
+3. When it comes up, select 1 to say yes to installing the server.
+4. After it's done, it will ask if you want to install modules. Go to step 9 if you want to skip this, but it's recommended to at least install sectors.
+5. it will download a list of module names and such. For the sake of tutorial reasons we'll install sectors only.
+6. Enter the number of the module you want to install
+7. The module will be auto installed for you.
+8. If you want to install more modules, repeat step 5-6, otherwise enter 0 to exit module installation
+9. run server
+
+Old way
 1. Turn on the computer and cd to the folder you want to install to
 2. run the command wget -f https://raw.githubusercontent.com/cadergator10/opencomputer-security-system/main/src/server/2.%23.%23/server.lua server.lua
 3. run server
