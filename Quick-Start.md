@@ -2,7 +2,7 @@
 
 1. You should first install the server onto your computer. Run "pastebin run cP70MhB0"
 2. When it comes up, select 1 to say yes to installing the server.
-3. After it's done, it will ask if you want to install modules. Go to step # if you want to skip this, but it's recommended to at least install sectors.
+3. After it's done, it will ask if you want to install modules. Go to step 8 if you want to skip this, but it's recommended to at least install sectors.
 4. it will download a list of module names and such. For the sake of tutorial reasons we'll install sectors only.
 5. Enter the number of the module you want to install
 6. The module will be auto installed for you.
