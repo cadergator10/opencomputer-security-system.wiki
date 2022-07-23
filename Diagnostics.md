@@ -1,5 +1,5 @@
 # What is it?
-Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics, accelerated door setup, runtime door editing, ajd programs on it. Requires a tier 2 graphics card.
+Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics, accelerated door setup, runtime door editing, and remote control programs on it. Requires a tier 2 graphics card.
 
 ## Diagnostics
 This is how you can see what all the doors are set up to, check passes, and see if the door is working correctly.
@@ -24,7 +24,7 @@ Accelerated door setup is a much easier and quicker way to set up doors, especia
 To scan the blocks with the tablet (when prompted), hold right click for a second. DO NOT SNEAK RIGHT CLICK as this will reboot the tablet, unlinking the tablet and breaking setup (meaning a restart of setup is necessary)
 
 ## Runtime door editing
-Sometimes, it's much easier to edit the door without having to close out of the program and enter the pastebin code everytime. What this does is it will allow you to swipe the admin card in the door control system and edit it straight from the tablet. Then, when your done, it submits it to the door control, which then sends it to the server. You can edit the door type, name, toggle and delay, passes, uuids for reader and door control, and forceopen/bypass lock (which is going to go obsolete with update 2.4.0) Notice: uuid editing does not support scanning the reader and doorcontrol, so you will have to click them with an analyzer and copy the uuid that way.
+Sometimes, it's much easier to edit the door without having to close out of the program and enter the pastebin code everytime. What this does is it will allow you to swipe the admin card in the door control system and edit it straight from the tablet. Then, when your done, it submits it to the door control, which then sends it to the server. You can edit the door type, name, toggle and delay, passes, uuids for reader and door control, and sector (forceopen and bypasslock obselete as of 2.4.0, but editing prior versions still works) Notice: uuid editing does not support scanning the reader and doorcontrol, so you will have to click them with an analyzer and copy the uuid that way.
 
 ### Instructions
 1. Turn on the tablet and run this program
