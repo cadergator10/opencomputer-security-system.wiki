@@ -1,6 +1,6 @@
 # What is the security api?
 
-The security API is a link to the security system so you can make your own programs that run with credentials from the server (If someone has pass, then the code runs etc.) It adds a lot more variability to your creations if you want to add something unique. Want a program that lets you control your robots that only lets you use it if you have a pass? This is the way. **On top of that, it allows custom usage of the security system with the hidden strings! For example: want someone to only be able to open a door 5 times? Count down the uses every time they swipe their card using the security api to grab the variables (coming out on version 2.3.0)**
+The security API is a link to the security system so you can make your own programs that run with credentials from the server (If someone has pass, then the code runs etc.) It adds a lot more variability to your creations if you want to add something unique. Want a program that lets you control your robots that only lets you use it if you have a pass? This is the way. On top of that, it allows custom usage of the security system with the hidden strings! For example: want someone to only be able to open a door 5 times? Count down the uses every time they swipe their card using the security api to grab the variables. You can also crypt and decrypt strings and send messages easily through the API. (crypt and send in 2.4.0 only)
 
 # How to setup the regular program
 
@@ -125,3 +125,8 @@ while true do
 end
 ```
 
+# Crypting and Decrypting strings
+This is a function only available to versions 2.4.0 and up, which is being released soon. There isn't much you need to know as it's fairly simple. Just make sure the program runs the setup() function, then run the crypt(str,reverse), setting str to the crypted or uncrypted string and reverse to true or false: false if you want to crypt a string, and true if you want to decrypt a string. crypt will return 2 values: true if it succeeds first, and the crypted/decrypted string second if it succeeds.
+
+# Sending messages through the API
+With the introduction of modules through the 2.4.0 update, you may want to create a program to interface with a new module you made for the server, but how do you send messages to the server? With this new method, you can! Make sure the program runs the setup() function, then run send(wait,...), replacing wait with true and false, depending on if you want to wait for a return from the server. The ... is just the data you want to send through the server, although the server only will receive 2 data (send(wait,data1,data2)) If you don't wait for a return, it will return true as well as "no return requested. If you do wait, it will return three values: true if it succeeds, and the 2 values received from the modem (only pulls 2 values from modem, as that's also the max the server can send anyway)
