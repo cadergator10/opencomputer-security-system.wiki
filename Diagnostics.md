@@ -1,5 +1,5 @@
 # What is it?
-Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics, accelerated door setup, runtime door editing, and remote control programs on it. Requires a tier 2 graphics card.
+Diagnostics is the program you can put on a tablet which has certain very helpful features you can use. Currently, it has the diagnostics, accelerated door setup, runtime door editing, and remote control programs on it. Requires a tier 2 graphics card. The diagnostic tablet also supports the range extender supplied by the Servertine database using a linking card.
 
 ## Diagnostics
 This is how you can see what all the doors are set up to, check passes, and see if the door is working correctly.
@@ -9,22 +9,21 @@ This is how you can see what all the doors are set up to, check passes, and see 
 2. Press 1 to select diagnostics
 3. Swipe the door's magreader you want to check
 
-That's it. There are 3 pages: main door, pass types, and entire door. Entire door only shows up if its a multidoor and lets you see all the door configurations. main door shows the specific door you swiped. pass types shows all the pass configurations for the door.
+That's it. There are 3 pages: main door, pass types, and entire door. Entire door lets you see all the door configurations. main door shows the specific door you swiped. pass types shows all the pass configurations for the door.
 
 ## Accelerated Door Setup
-Accelerated door setup is a much easier and quicker way to set up doors, especially multi doors. It involves you requesting to use the accelerated door setup on the autoinstaller, then entering the code onto the tablet that shows up on the doorcontrol screen. This will link them together so you can do all the editing on the tablet. On top of that, if you build the tablet with an analyzer component in it, you can scan the door controller and the magnetic card reader INSTEAD of copying the uuid and pasting it. It speeds up setup considerably.
+Accelerated door setup is a much easier and quicker way to set up doors. You have to request the accelerated door setup on the autoinstaller, then go into the autoinstaller program. This will link them together so you can do all the editing on the tablet. On top of that, if you build the tablet with an analyzer component in it, you can scan the door controller and the magnetic card readers INSTEAD of copying the uuid and pasting it. It speeds up setup considerably.
 
 ### Instructions
 1. Turn on the tablet and run this program
-2. press 2 to select accelerated door setup
 3. Run the autoinstaller on the door control and select the option to use the accelerated door setup.
-4. enter the 4 digit code from the door control onto the tablet.
-5. You should be linked now, and able to do all autoinstaller functions on the tablet.
+4. Open the autoinstaller program on the diagnostic tablet.
+5. You should automatically be linked now, and able to do all autoinstaller functions on the tablet.
 
 To scan the blocks with the tablet (when prompted), hold right click for a second. DO NOT SNEAK RIGHT CLICK as this will reboot the tablet, unlinking the tablet and breaking setup (meaning a restart of setup is necessary)
 
 ## Runtime door editing
-Sometimes, it's much easier to edit the door without having to close out of the program and enter the pastebin code everytime. What this does is it will allow you to swipe the admin card in the door control system and edit it straight from the tablet. Then, when your done, it submits it to the door control, which then sends it to the server. You can edit the door type, name, toggle and delay, passes, uuids for reader and door control, and sector (forceopen and bypasslock obselete as of 2.4.0, but editing prior versions still works) Notice: uuid editing does not support scanning the reader and doorcontrol, so you will have to click them with an analyzer and copy the uuid that way.
+Sometimes, it's much easier to edit the door without having to close out of the program and enter the pastebin code everytime. What this does is it will allow you to swipe the admin card in the door control system and edit it straight from the tablet. Then, when your done, it submits it to the door control, which then sends it to the server. You can edit the door type, name, toggle and delay, passes, uuids for reader and door control, and sector. Notice: uuid editing does not support scanning the reader and doorcontrol, so you will have to click them with an analyzer and copy the uuid that way.
 
 ### Instructions
 1. Turn on the tablet and run this program
@@ -35,7 +34,7 @@ Sometimes, it's much easier to edit the door without having to close out of the 
 There should be a space below all the diag info. This is where all the text will be when editing the door. This means you should be able to see all previous variables while editing for reference (if needed)
 
 ### Controls:
-+ Left and right arrows: changes the page (if a multidoor with more doors.) Will be disabled if editing a door.
++ Left and right arrows: changes the page. Will be disabled if editing a door.
 + Enter: Identify the door you are changing. This is helpful if you have a big multidoor system. If using the new OpenSecurity version (currently not pulled into the main branch yet), it will flash the magreader lights for a few seconds. If using earlier versions, it will open and shut the door a few times. Only works for multi doors.
 + Clicking the screen: Will finish editing and submit the data to the door controls. Disabled if editing a door.
 + Number keys: Will select what you want to edit. They will be listed on the tablet as to which they edit.
