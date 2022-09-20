@@ -1,55 +1,52 @@
 # What is it?
 The sector system is a system built to make the forceOpen and bypassLock obselete. You can create sectors in the database and configure them to however you like.
 
-# Setup Sector module on Server
-This is assuming the server is already setup.
+# Installation
 
-1. Run "pastebin run cP70MhB0" on the server in the directory of the server (not modules)
-2. When it detects the old files, select the "Install Modules" function by entering it's number
-3. It will install a list of all modules available to autoinstall. Select the Door Sectors module by entering it's number
-4. Once it installs, enter 0 to exit module installation
-5. Run the server.
-
-The server should now have the sectors module installed.
-
-# Database
-The database is where you can change base sector variables, like passes to open/disable lockdowns, etc. You can't change sector status however. Remember: it's recommended to reboot the database to get up to date userlist and sector settings. Also don't leave database on all the time.
+The way you install this is to ensure you install the Sector module along with the security module in the database, which will install the modules on the server and database.
 
 ## Creating a Sector
 
 1. Turn on Database
 2. Press new sector
-3. Enter the name you want the sector to be called in the input box
-4. Press Add Sector
+3. Select the sector that was added
+4. Change the name in the text box next to that list.
+5. The name should be changed.
 
 ## Deleting a Sector
 
 1. Turn on Database
-2. Press del sector
-3. Choose the sector you want to delete
-4. press remove sector
+2. Select the sector you want to remove
+3. Press del sector
+4. The sector should be removed.
 
-## Changing sector variables
+## Adding a sector variable
+1. Select the sector you want to add the pass
+2. Choose the pass you want to add
+3. Change the extra data associated with the pass that is necessary. If level (int) pass, enter the level you want to check for. If group (-int) pass, then select the group you want to check for. If multi string or regular string, enter the text you want to check for. If bool, nothing is needed.
+4. Choose the lock bypass type. If disableLockdown then it will disable any lockdown active with a double swipe. If open Door then, if a sector is in lockdown, it will let you enter anyway.
+5. Choose priority. 1 is highest priority and 5 is lowest. The pass set to higher priority will be enacted on than one with lower priority if someone has both passes.
+6. Click add pass. This will add the pass to the list in sectors.
 
-1. Turn on Database
-2. Select the sector you want to change
-3. Set sector's override type to either openDoor or disableLockdown. openDoor just lets you open the door if you have both the correct sector pass and the correct door passes. disableLockdown lets you disable the entire sector lockdown if you have the correct sector pass. disableLockdown works on both lock open and lockdown while openDoor only works on lockdown.
-4. Click manage passes to change passes. passes work with the sector's override type to open a door or disable it's lockdown.
-5. Choose the pass to add to the sector by choosing the pass from the second dropdown
-6. If a group, int, or string pass, set what you want it to check from the input or dropdown below the pass drop.
-7. Click add pass to add the pass settings.
-8. If you want to delete a pass from the sector, select the pass to remove from the 1st dropdown, then click delete pass.
-9. Click the background to leave the menu
-10. Click updateserver to update changes.
+## Removing a sector variable
+1. Select the sector you want to remove the pass from
+2. Select the pass you want to remove
+3. Press remove pass. The pass will be removed from the list.
+
+## Editing a sector variable
+1. Select the sector you want to edit a pass for.
+2. Select the pass you want to edit.
+3. Press edit pass. It will copy all variables over to the data area on the right of the list and remove it from the list.
 
 # Sector Control program
 
-SectorControl is a special program to lockdown or open sectors. It's seperate from all the other programs, so you will need another PC to run it. Recommend at least tier 2 screen and gpu and requires a tier 2 redstone card and ProjectRed bundled redstone. Remember, if any changes are done to Sectors in the Database, you need to restart the sector control program to get changes.
+SectorControl is a special program to lockdown or open sectors. It's seperate from all the other programs, so you will need another PC to run it. Recommend at least tier 2 screen and gpu and requires a tier 2 redstone card and ProjectRed bundled redstone.
 
 ## Installation
 1. Set up the computer you are going to be installing this on, and cd, if necessary, to wherever you want to install this.
 2. run `wget -f "https://raw.githubusercontent.com/cadergator10/opensecurity-scp-security-system/main/src/extras/sectorcontrol.lua" "sc.lua"` (sc.lua can be changed to another program, but for sakes of tutorial it will be based off of sc.lua)
 3. Run sc
+4. If the port is not shown on the server, it will ask you for the port. Enter the port the server is set to (default is 1000)
 
 ## Redstone Setup
 1. Use the arrow keys to select which function you want to change. Down/Up selects one of them from the current page, while Left/Right changes the page.
